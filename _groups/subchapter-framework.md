@@ -10,3 +10,5 @@ The Sub-Chapter Framework Working Group (SCFWG) is established to design and rec
 
 
 <a href="/wiki.html#https://www.menacose.org/menacose-wiki/Working-Groups/Sub-Chapter-Framework-Working-Group" class="btn btn-primary">Read more</a>
+
+<a href="https://forms.gle/y1v5PmBPyDknfpdLA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Apply to Found a Sub-Chapter</a>
