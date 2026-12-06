@@ -30,6 +30,9 @@ description: "Meet the dedicated leadership team driving the vision and mission 
 						<p>{{item.designation}}</p>
 					</div>
 				</div>
+			{% if item.designation == 'Secretary' %}
+			<p class="mt-3"><a href="{{ '/volunteer/chapter-secretary/' | relative_url }}">Chapter Secretary volunteer opportunity &rarr;</a></p>
+			{% endif %}
 			</div>
 			{% endfor %}
 		</div>
