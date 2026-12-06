@@ -113,11 +113,6 @@ team:
     image : "/assets/images/team/Bassem.png"
     link: "https://www.linkedin.com/in/drbassemhassan?originalSubdomain=de"
     
-  - name : "Hassan Mohamed"
-    designation : "Secretary"
-    image : "/assets/images/team/Hassan.png"
-    link: "https://www.linkedin.com/in/hassan-eldeeb22/"
-  
   - name : "Mohamed Adel"
     designation : "Programs"
     image : "/assets/images/team/Mohamed.png"

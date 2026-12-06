@@ -13,6 +13,8 @@ main:
         url: /subchapters
       - name: Newsletters
         url: /tag/newsletters
+      - name: Announcements
+        url: /tag/announcements
       - name: Contact Us
         url: /contact
   - name: Events
