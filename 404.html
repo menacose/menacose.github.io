@@ -1,8 +1,25 @@
 ---
 layout: default
-header_image: "/assets/images/404.jpg"
-title: "404"
-description: "404 Page Not Find"
+title: "Page not found"
+eyebrow: "Error 404"
+description: "The page you're looking for may have moved or no longer exists."
+permalink: /404.html
+hide_cta: true
 ---
 
 {% include page_header.html %}
+
+<section class="section">
+  <div class="container">
+    <div class="empty-state">
+      <h2 class="h4">Let's get you back on track</h2>
+      <p>Try one of these popular pages instead.</p>
+      <div class="btn-row justify-content-center">
+        <a class="btn btn-primary" href="{{ '/' | relative_url }}">Home</a>
+        <a class="btn btn-outline-primary" href="{{ '/tag/events/' | relative_url }}">Events</a>
+        <a class="btn btn-outline-primary" href="{{ '/join' | relative_url }}">Join us</a>
+        <a class="btn btn-outline-primary" href="{{ '/contact' | relative_url }}">Contact</a>
+      </div>
+    </div>
+  </div>
+</section>

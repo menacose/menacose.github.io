@@ -1,12 +1,14 @@
 ---
 layout: event
 title: "AI Copilot for Systems Engineering"
-date: 2020-11-16
+date: 2025-11-16
 tags: events
 categories: [events]
 image: "/assets/images/blog/se-ai-copilot.png"
 author: "Kareem Elaasar"
 featured: true
+description: "An INCOSE MENA Expert Talk by Kareem Elaasar on how AI copilots can accelerate requirements analysis, design exploration, document authoring, and knowledge reuse."
+excerpt: "Discover how AI copilots are reshaping systems engineering — practical use cases, guardrails, and lessons learned."
 ---
 
 ### Description

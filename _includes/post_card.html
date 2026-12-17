@@ -1,0 +1,21 @@
+{% assign p = include.post %}
+{% assign card_date = p.event_date | default: p.date %}
+{% assign card_tag = p.tags | first %}
+<article class="post-card">
+  <a class="post-card__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% if p.image %}
+    <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+    {% else %}
+    <span class="post-card__placeholder"><img src="{{ site.logo | relative_url }}" alt=""></span>
+    {% endif %}
+  </a>
+  <div class="post-card__body">
+    <div class="post-card__meta">
+      {% if card_tag %}<span class="chip">{% include tag_label.html tag=card_tag %}</span>{% endif %}
+      <time datetime="{{ card_date | date_to_xmlschema }}">{{ card_date | date: "%-d %b %Y" }}</time>
+    </div>
+    <h3 class="post-card__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    <p class="post-card__excerpt">{{ p.excerpt | strip_html | strip_newlines | truncatewords: 22 }}</p>
+    <a class="link-arrow" href="{{ p.url | relative_url }}" aria-label="Read more: {{ p.title | escape }}">Read more</a>
+  </div>
+</article>

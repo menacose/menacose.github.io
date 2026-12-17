@@ -1,19 +1,20 @@
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.menacose.org/" # the base hostname & protocol for your site, e.g. http://example.com or  https://Dizerjk.netlify.com
-title: "MENACOSE -  MENA Council of Systems Engineering"
+title: "INCOSE MENA (MENACOSE)"
+tagline: "Advancing systems engineering across the Middle East & North Africa"
 email: "mena@incose.net"
 phone: ""
-address: "Founded in 2025, INCOSE MENA (MENACOSE) aims at democratising the practices of Systems Engineering in the MENA region."
+address: "Online chapter serving the Middle East & North Africa"
 author: maelaasar
 description: >- # this means to ignore newlines
-  MENACOSE - MENA Council of Systems Engineering
-logo: "/assets/images/logo.png"
-logo_icon: "/assets/images/logo.png"
+  INCOSE MENA (MENACOSE) is the Middle East & North Africa chapter of the International Council on Systems Engineering, advancing systems engineering practice, education, and collaboration across the region.
+logo: "/assets/images/logo-web.png"
+logo_icon: "/assets/images/logo-web.png"
 # contact form action
 contact_form_action: "#" # works with https://fomrspree.io
 mailchimp_list: ""
-footer_content: ""
-copyright: "MENACOSE &copy; 2025 All Right Reserved"
+footer_content: "The Middle East & North Africa chapter of INCOSE. Founded in 2025 to make systems engineering practice, education, and collaboration accessible across the region."
+copyright: "INCOSE MENA (MENACOSE). All rights reserved."
 # page header default image
 cover_image: "/assets/images/bg/about-bg.jpg"
 google_map_api: ""
@@ -21,11 +22,15 @@ google_map_api: ""
 ############### Call to Action ###############
 cta:
   enable: true
-  title: "Interested in Supporting Our Mission?"
-  bg_image: "/assets/images/bg/cta-bg-2.png"
+  eyebrow: "Get involved"
+  title: "Help shape the future of systems engineering in MENA"
+  content: "Join INCOSE, select the MENA chapter, and connect with practitioners, researchers, and organisations across the region."
   button:
-    label: "Join Us"
-    link: "join"
+    label: "Join INCOSE MENA"
+    link: "/join"
+  secondary_button:
+    label: "Contact us"
+    link: "/contact"
 
 ################## Social site ###############
 social:
@@ -119,3 +124,14 @@ feed:
   collections:
     posts:
       path: "/index.xml"
+
+# Repository files that should not be published
+exclude:
+  - README.md
+  - SITE_MAINTENANCE.md
+  - LICENSE
+  - start.sh
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

@@ -2,44 +2,33 @@
 layout: default
 header_image: "/assets/images/bg/networking.jpg"
 title: "Networking"
-description: "Networking within INCOSE MENA fosters collaboration and growth through initiatives like the Expert Talk Series, Qahwa Gatherings, Working Groups, Corporate Partnerships, and Academia Outreach. Join us to connect with professionals and institutions shaping the future of systems engineering."
+eyebrow: "Services"
+description: "Connect with professionals, academics, and organisations shaping the future of systems engineering in the region."
 ---
 
 {% include page_header.html %}
 
-<!-- About Start -->
-<section class="section about overflow-hidden">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-5">
-				<div class="about-img">
-					<img src="{{'/assets/images/about/aboutss.jpg' | relative_url}}" alt="" class="img-fluid w-100"/>
-					<div class="video-play">
-						<div class="play-bg">
-							<a class="popup-youtube" href="https://www.youtube.com/watch?v=jrkvirglgaQ"><i class="fa fa-play"></i></a>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="col-lg-6 col-md-7 offset-lg-1 mt-5 mt-md-0">
-				<p>Networking within INCOSE MENA is at the heart of our mission to foster collaboration, knowledge sharing, and professional growth in the systems engineering community. Through a variety of initiatives, we bring together professionals, academics, and organizations to shape the future of systems engineering in the region.</p>
-				<p><strong>Key Networking Opportunities:</strong></p>
-				<ul>
-					<li><strong>Expert Talk Series:</strong> Engage with industry leaders and thought experts who share insights, innovations, and best practices in systems engineering.</li>
-					<li><strong>Qahwa Gatherings:</strong> Participate in informal yet impactful sessions designed to connect professionals, exchange ideas, and discuss topics of interest over a cup of Qahwa.</li>
-					<li><strong>Working Groups:</strong> Collaborate with peers on specialized topics to advance systems engineering practices and address regional challenges.</li>
-					<li><strong>Corporate Partnerships:</strong> Build strategic alliances with organizations to promote systems engineering adoption and drive impactful projects.</li>
-					<li><strong>University Outreach:</strong> Partner with academic institutions to integrate systems engineering into curricula, mentor students, and inspire the next generation of engineers.</li>
-					<li><strong>Community Engagement:</strong> Join forums, events, and collaborative platforms to connect with like-minded professionals and contribute to the growth of the systems engineering community.</li>
-				</ul>
-				<p>INCOSE MENA provides a vibrant platform for networking, enabling members to build meaningful connections, share knowledge, and collaborate on initiatives that advance the field of systems engineering. Whether you are a seasoned professional or new to the field, our networking opportunities are designed to help you grow and make a lasting impact.</p>
-			</div>
-		</div>
-	</div>
+<section class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Key opportunities</p>
+      <h2 class="section-title">Grow your network, share your knowledge</h2>
+      <p class="section-lead">Networking is at the heart of our mission. Whether you are a seasoned professional or new to the field, there's a place for you.</p>
+    </div>
+    <div class="row">
+      {% assign items = "ti-microphone|Expert Talk Series|Engage with industry leaders who share insights, innovations, and best practices.|/events/expert-talks;ti-comments-smiley|Qahwa Gatherings|Informal sessions to connect, exchange ideas, and discuss topics over a cup of qahwa.|/events/qahwa-gatherings;ti-layers-alt|Working Groups|Collaborate with peers on specialised topics and regional challenges.|/services/groups;ti-briefcase|Corporate Partnerships|Build strategic alliances that promote systems engineering adoption and drive impactful projects.|/contact;ti-ruler-pencil|University Outreach|Integrate systems engineering into curricula, mentor students, and inspire the next generation.|/contact;ti-world|Community Engagement|Join forums, events, and collaborative platforms across the region and the global INCOSE network.|/tag/events/" | split: ";" %}
+      {% for it in items %}{% assign f = it | split: "|" %}
+      <div class="col-lg-4 col-md-6 mb-4">
+        <a class="feature-tile" href="{{ f[3] | relative_url }}">
+          <span class="icon-badge"><i class="{{ f[0] }}" aria-hidden="true"></i></span>
+          <h3 class="feature-tile__title">{{ f[1] }}</h3>
+          <p class="feature-tile__text">{{ f[2] }}</p>
+          <span class="link-arrow">Learn more</span>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
 </section>
-<!-- About End -->
 
-<!-- Call To action Start -->
 {% include call_to_action.html %}
-<!-- Call to action End -->
-

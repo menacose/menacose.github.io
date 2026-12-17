@@ -1,0 +1,43 @@
+{% comment %} Shared article body for post, event and newsletter layouts. {% endcomment %}
+{% assign display_date = page.event_date | default: page.date %}
+{% assign first_tag = page.tags | first %}
+{% capture meta %}
+  {% if first_tag %}<a class="chip chip--light" href="{{ '/tag/' | append: first_tag | append: '/' | relative_url }}">{% include tag_label.html tag=first_tag %}</a>{% endif %}
+  {% if page.event_date %}<span><i class="ti-calendar" aria-hidden="true"></i> {{ page.event_date | date: "%-d %B %Y" }}</span>{% else %}<span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></span>{% endif %}
+  {% if page.author %}<span>By {{ page.author }}</span>{% endif %}
+{% endcapture %}
+
+{% if page.full_width %}
+  {{ content }}
+{% else %}
+{% include page_header.html meta=meta hide_description=true image=page.header_image %}
+
+<section class="section section--article">
+  <div class="container">
+    <article class="article">
+      {% assign hero_image = page.post_image | default: page.image %}
+      {% if include.show_image and hero_image %}
+      <figure class="article__figure">
+        <img src="{{ hero_image | relative_url }}" alt="{{ page.title | escape }}">
+      </figure>
+      {% endif %}
+      <div class="prose">
+        {{ content }}
+      </div>
+      <footer class="article__footer">
+        {% if page.tags %}
+        <div class="article__tags">
+          {% for tag in page.tags %}
+          <a class="chip" href="{{ '/tag/' | append: tag | append: '/' | relative_url }}">{% include tag_label.html tag=tag %}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+        {% include social_share.html %}
+      </footer>
+    </article>
+  </div>
+</section>
+{% endif %}
+
+{% include related_posts.html %}
+{% include call_to_action.html %}

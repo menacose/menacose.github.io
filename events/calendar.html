@@ -2,7 +2,8 @@
 layout: default
 header_image: "/assets/images/bg/calendar.jpg"
 title: "Events Calendar"
-description: "Explore the INCOSE MENA Events Calendar to stay updated on our upcoming activities, including Expert Talks, Qahwa Gatherings, Public Webinars, Info Sessions, Working Groups, and much more."
+eyebrow: "Events"
+description: "Upcoming expert talks, Qahwa gatherings, webinars, info sessions, and working-group meetings."
 ---
 
 {% include page_header.html %}
@@ -13,11 +14,10 @@ description: "Explore the INCOSE MENA Events Calendar to stay updated on our upc
 <!-- Events Calendar Start -->
 <section class="section">
 	<div class="container">
-		<div class="row justify-content-center">
-			<div class="col-lg-10">
-				<div id='calendar'></div>
-			</div>
+		<div class="calendar-card">
+			<div id="calendar"></div>
 		</div>
+		<p class="text-muted text-center mt-4 mb-0">Looking for past events? <a href="{{ '/tag/events/' | relative_url }}">Browse all events</a>.</p>
 	</div>
 </section>
 <!-- Events Calendar End -->
@@ -41,6 +41,16 @@ document.addEventListener('DOMContentLoaded', function() {
         },
       {% endfor %}
     {% endif %}
+    {% assign dated_posts = site.posts | where_exp: "p", "p.event_date" %}
+    {% for p in dated_posts %}{% unless p.sync_source == 'outlook' %}
+        {
+          title: '{{ p.title | escape }}',
+          start: '{{ p.event_date | date: "%Y-%m-%d" }}',
+          {% if p.event_end_date %}end: '{{ p.event_end_date | date: "%Y-%m-%d" }}',{% endif %}
+          url: '{{ p.url | relative_url }}',
+          allDay: true
+        },
+    {% endunless %}{% endfor %}
   ];
   
   var calendar = new FullCalendar.Calendar(calendarEl, {
@@ -51,10 +61,13 @@ document.addEventListener('DOMContentLoaded', function() {
       right: 'dayGridMonth,timeGridWeek,listWeek'
     },
     events: events,
+    height: 'auto',
+    firstDay: 0,
+    buttonText: { today: 'Today', month: 'Month', week: 'Week', list: 'List' },
     eventClick: function(info) {
       if (info.event.url) {
-        window.open(info.event.url);
         info.jsEvent.preventDefault();
+        window.location.href = info.event.url;
       }
     }
   });

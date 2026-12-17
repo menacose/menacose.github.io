@@ -1,0 +1,19 @@
+{% assign related = site.posts | where_exp: "p", "p.url != page.url" %}
+{% if related.size > 0 %}
+<section class="section section--surface">
+  <div class="container">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Keep reading</p>
+        <h2 class="section-title">More from INCOSE MENA</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/tag/events/' | relative_url }}">All events</a>
+    </div>
+    <div class="row">
+      {% for post in related limit: 3 %}
+      <div class="col-lg-4 col-md-6 mb-4">{% include post_card.html post=post %}</div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

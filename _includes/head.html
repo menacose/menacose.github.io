@@ -1,27 +1,44 @@
 <head>
   <meta charset="utf-8">
-  <title>{% if page.title %}{{page.title}}{% else %}{{site.title}}{% endif %}</title>
+  {% assign page_title = page.title | default: site.title | strip_html %}
+  {% if page.title and page.url != '/' %}{% assign full_title = page_title | append: ' | INCOSE MENA' %}{% else %}{% assign full_title = site.title | append: ' | ' | append: site.tagline %}{% endif %}
+  {% assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 200 %}
+  {% assign share_image = page.image | default: page.post_image | default: '/assets/images/social-card.jpg' %}
+  <title>{{ full_title }}</title>
 
-  <!-- mobile responsive meta -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="{%if page.description%}{{page.description}}{%else%}{{site.description}}{%endif%}">
-  
-  <!-- theme meta -->
-  <meta name="theme-name" content="dizer-jekyll" />
-    
-  {% if site.author %}
-  <meta name="author" content="{{ . }}">
-  {% endif %}
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page_description | escape }}">
+  <meta name="author" content="INCOSE MENA">
+  <meta name="theme-color" content="#1f1f40">
+  <link rel="canonical" href="{{ page.url | replace: '/index.html', '/' | absolute_url }}">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:site_name" content="INCOSE MENA">
+  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ page_description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ share_image | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title | escape }}">
+  <meta name="twitter:description" content="{{ page_description | escape }}">
+  <meta name="twitter:image" content="{{ share_image | absolute_url }}">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap">
 
   {% for css in site.data.plugins.css %}
   <link rel="stylesheet" href="{{ css | relative_url }}">
   {% endfor %}
 
   <!-- Main Stylesheet -->
-  <link href="{{ '/assets/scss/style.css' | relative_url }}" rel="stylesheet">
+  <link href="{{ '/assets/scss/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
 
   <!--Favicon-->
   <link rel="icon" href="{{ '/assets/images/favicon.ico' | relative_url }}?v=incose-mena" sizes="any">
   <link rel="icon" href="{{ '/assets/images/favicon.png' | relative_url }}?v=incose-mena" type="image/png" sizes="256x256">
-  
+  <link rel="apple-touch-icon" href="{{ '/assets/images/favicon.png' | relative_url }}?v=incose-mena">
+  <link rel="alternate" type="application/atom+xml" title="INCOSE MENA updates" href="{{ '/index.xml' | relative_url }}">
 </head>

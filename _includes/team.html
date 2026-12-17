@@ -1,22 +1,14 @@
-<!-- Team Start -->
-{% assign team = site.data.homepage.team %}
-{% if team.enable %}
-<section class="team">
-	<div class="container-fluid p-0">
-		<div class="row no-gutters">
-			{% for item in team.item limit:4 %}
-			<div class="col-md-3 col-sm-6">
-				<div class="team-item position-relative">
-					<img src="{{item.image | relative_url }}" alt="" class="img-fluid">
-					<div class="team-overlay-content px-4 py-3">
-						<h5 class="mb-0 text-white">{{item.name}}</h5>
-						<p>{{item.designation}}</p>
-					</div>
-				</div>
-			</div>
-			{% endfor %}
-		</div>
-	</div>
+{% if site.data.homepage.team.enable %}
+<section class="section section--surface">
+  <div class="container">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Leadership</p>
+        <h2 class="section-title">Meet the board</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/team' | relative_url }}">Leadership team</a>
+    </div>
+    {% include team_grid.html %}
+  </div>
 </section>
 {% endif %}
-<!-- Team End -->

@@ -1,72 +1,151 @@
-.bg-primary {
-	background: $primary-color !important;
-}
-
-.bg-secondary {
-	background: $secondary-color !important;
-}
-
-.bg-extra {
-	background: $extra-color;
-}
-
-.bg-blue{
-	background: $blue !important;
-}
-
-.text-color {
-	color: $primary-color;
-}
-
-.text-black {
-	color: $black;
-}
-
-.section {
-	padding: 120px 0px;
-}
-
-.section-sm {
-	padding: 80px 0px 65px 0px;
-}
-
-.content.text-white *{
-	color: $white;
-}
-
+// ---------------------------------------------------------------------------
+// Base elements & utilities
+// ---------------------------------------------------------------------------
 a {
-	transition: all .3s ease;
-	-moz-transition: all .3s ease;
-	-webkit-transition: all .3s ease;
-	-o-transition: all .3s ease;
+  color: $coral-700;
+  transition: color .2s $ease;
+
+  &:hover, &:focus { color: $coral-600; text-decoration: none; }
 }
 
-a:hover {
-	color: $primary-color !important;
+img { max-width: 100%; height: auto; }
+
+:focus-visible { outline: 3px solid rgba($coral-500, .5); outline-offset: 2px; }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 10000;
+  padding: .6rem 1rem;
+  border-radius: $radius-sm;
+  background: $white;
+  color: $ink;
+  font-weight: 600;
+  &:focus { top: 1rem; }
 }
 
-a:hover,
-a:focus {
-	outline: 0;
-	text-decoration: none;
+.container { max-width: 1200px; }
+
+// Legacy utility classes still referenced by content
+.bg-primary { background: $coral-500 !important; }
+.bg-secondary { background: $navy-800 !important; }
+.bg-light { background: $surface !important; }
+.text-color { color: $coral-700; }
+.text-muted { color: $muted !important; }
+.text-sm { font-size: .875rem; }
+
+// Sections
+.section { padding: 96px 0; }
+.section--surface { background: $surface; }
+.section--article { padding-top: 64px; }
+.section-sm { padding: 64px 0; }
+
+@include desktop {
+  .section { padding: 72px 0; }
+}
+@include tablet {
+  .section { padding: 56px 0; }
+  .section--article { padding-top: 40px; }
 }
 
-.text-yello {
-	color: $yello;
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .9rem;
+  color: $coral-700;
+  font-family: $heading-font;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+
+  &::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+
+  &--light { color: $coral-500; }
+}
+.text-center .eyebrow { justify-content: center; }
+
+.section-head {
+  max-width: 720px;
+  margin-bottom: 48px;
+
+  &.text-center { margin-left: auto; margin-right: auto; }
+
+  &--split {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    max-width: none;
+    flex-wrap: wrap;
+  }
 }
 
-.text-sm-2 {
-	font-size: 18px;
+.section-title { margin-bottom: 0; }
+.section-lead {
+  margin: 1rem 0 0;
+  font-size: 1.0625rem;
+  color: $muted;
 }
 
-.overflow-hidden {
-	overflow: hidden !important;
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: $coral-700;
+  font-family: $heading-font;
+  font-size: .9rem;
+  font-weight: 600;
+
+  &::after {
+    content: "\2192";
+    transition: transform .2s $ease;
+  }
+
+  &:hover { color: $coral-600; }
+  &:hover::after { transform: translateX(3px); }
+
+  &--light { color: $white; }
 }
 
-.slick-slide {
-	outline: 0;
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: .22rem .65rem;
+  border-radius: 999px;
+  background: rgba($coral-500, .12);
+  color: $coral-700;
+  font-family: $heading-font;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  line-height: 1.5;
 
-	img {
-		display: inline-block;
-	}
+  &--light {
+    background: rgba($white, .12);
+    color: $white;
+    &:hover { background: rgba($white, .2); color: $white; }
+  }
+}
+a.chip:hover { background: rgba($coral-500, .2); color: $coral-700; }
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba($coral-500, .16), rgba($coral-500, .06));
+  color: $coral-700;
+  font-size: 1.35rem;
 }

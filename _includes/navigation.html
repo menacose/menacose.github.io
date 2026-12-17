@@ -1,28 +1,39 @@
-<ul class="navbar-nav ml-auto text-center">
+{% comment %} Normalise URLs (strip index.html, .html and trailing slash) so active states match. {% endcomment %}
+{% assign current = page.url | replace: 'index.html', '' | replace: '.html', '' %}
+{% assign last = current | slice: -1 %}
+{% if last == '/' and current != '/' %}{% assign current_len = current | size | minus: 1 %}{% assign current = current | slice: 0, current_len %}{% endif %}
+<ul class="navbar-nav ml-auto align-items-lg-center">
   {% for link in site.data.navigation.main %}
-  {% assign active = nil %}
-
-  {% for sublink in link.submenu %}
-  {% if page.url contains sublink.url %}
-  {% assign active = 'active' %}
+  {% assign active = false %}
+  {% if link.submenu %}
+    {% for sublink in link.submenu %}
+      {% assign su = sublink.url %}{% assign sl = su | slice: -1 %}
+      {% if sl == '/' %}{% assign sn = su | size | minus: 1 %}{% assign su = su | slice: 0, sn %}{% endif %}
+      {% if current == su %}{% assign active = true %}{% endif %}
+    {% endfor %}
+  {% elsif current == link.url %}
+    {% assign active = true %}
   {% endif %}
-  {% endfor %}
 
-  {% if page.url contains link.url %}
-  {% assign active = 'active' %}
-  {% endif %}
-
-  <li class="nav-item {% if link.submenu %} dropdown {% endif %}">
-    <a class="nav-link" {% if link.submenu %} data-toggle="dropdown"
-      {% endif %} href="{{link.url | relative_url}}">{{link.name}}{% if link.submenu %}<i
-        class="ti-angle-down ml-2"></i>{% endif %}</a>
-    {% if link.submenu %}
-    <ul class="sub-menu dropdown-menu">
+  {% if link.submenu %}
+  <li class="nav-item dropdown{% if active %} active{% endif %}">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-{{ link.name | slugify }}" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ link.name }}<i class="ti-angle-down" aria-hidden="true"></i></a>
+    <ul class="dropdown-menu" aria-labelledby="nav-{{ link.name | slugify }}">
       {% for sublink in link.submenu %}
-      <li><a class="dropdown-item" href="{{sublink.url |relative_url}}">{{sublink.name}}</a></li>
+      {% assign su = sublink.url %}{% assign sl = su | slice: -1 %}
+      {% if sl == '/' %}{% assign sn = su | size | minus: 1 %}{% assign su = su | slice: 0, sn %}{% endif %}
+      <li><a class="dropdown-item{% if current == su %} active{% endif %}" href="{{ sublink.url | relative_url }}"{% if current == su %} aria-current="page"{% endif %}>{{ sublink.name }}</a></li>
       {% endfor %}
     </ul>
-    {% endif %}
   </li>
+  {% elsif link.button %}
+  <li class="nav-item nav-item-cta">
+    <a class="btn btn-primary btn-sm" href="{{ link.url | relative_url }}">{{ link.name }}</a>
+  </li>
+  {% else %}
+  <li class="nav-item{% if active %} active{% endif %}">
+    <a class="nav-link" href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ link.name }}</a>
+  </li>
+  {% endif %}
   {% endfor %}
 </ul>

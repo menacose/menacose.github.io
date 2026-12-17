@@ -1,18 +1,21 @@
-<!-- Service Start -->
-<section class="service">
-	<div class="container">
-		<div class="row justify-content-center">
-			{% for service in site.data.homepage.services.item %}
-			<div class="col-lg-4 col-md-6">
-				<div class="service-item mb-4 mb-lg-0 text-center px-4">
-					<i class="{{ service.icon }} text-color icon-md"></i>
-					<h4 class="my-4 text-white">{{ service.title }}</h4>
-					<p>{{ service.content }}</p>
-				</div>
-			</div>
-			{% endfor %}
-			</div>
-		</div>
-	</div>
+{% assign services = site.data.homepage.services %}
+<section class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">{{ services.eyebrow }}</p>
+      <h2 class="section-title">{{ services.title }}</h2>
+    </div>
+    <div class="row">
+      {% for service in services.item %}
+      <div class="col-lg-4 col-md-6 mb-4">
+        <a class="feature-tile" href="{{ service.link | relative_url }}">
+          <span class="icon-badge"><i class="{{ service.icon }}" aria-hidden="true"></i></span>
+          <h3 class="feature-tile__title">{{ service.title }}</h3>
+          <p class="feature-tile__text">{{ service.content }}</p>
+          <span class="link-arrow">Learn more</span>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
 </section>
-<!-- Service End -->

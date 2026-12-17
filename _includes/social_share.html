@@ -1,21 +1,10 @@
-<ul class="list-inline post-share text-right">
-    <li class="list-inline-item"><h5>Share:</h5></li>
-    <li class="list-inline-item">
-        <a  href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ site.baseurl }}{{ page.url }}"
-        onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-        title="Share on Facebook" >
-        <i class="ti-facebook"></i>
-    </a>
-    </li>
-    <li class="list-inline-item">
-        <a  href="https://twitter.com/intent/tweet?text={{ page.title }}&url={{ site.url }}{{ site.baseurl }}{{ page.url }}"
-        onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-        title="Share on Twitter" >
-        <i class="ti-twitter"></i>
-     </a>
-    </li>
-    <li class="list-inline-item">
-        <a  href="http://pinterest.com/pin/create/button/?url=&media={{ site.url }}{{page.post_image }}&description=" onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=900,height=500,toolbar=1,resizable=0'); return false;" title="Share on Pinterest" >
-        <i class="ti-pinterest"></i>
-    </li>
-</ul>
+{% assign share_url = page.url | absolute_url %}
+{% assign share_title = page.title | strip_html | url_encode %}
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share__btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><i class="ti-linkedin" aria-hidden="true"></i></a>
+  <a class="share__btn" href="https://twitter.com/intent/tweet?text={{ share_title }}&amp;url={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on X"><i class="ti-twitter-alt" aria-hidden="true"></i></a>
+  <a class="share__btn" href="https://www.facebook.com/sharer/sharer.php?u={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on Facebook"><i class="ti-facebook" aria-hidden="true"></i></a>
+  <a class="share__btn" href="mailto:?subject={{ share_title }}&amp;body={{ share_url | url_encode }}" aria-label="Share by email"><i class="ti-email" aria-hidden="true"></i></a>
+  <a class="share__btn" href="{{ share_url }}" data-copy-link="{{ share_url }}" aria-label="Copy link"><i class="ti-link" aria-hidden="true"></i></a>
+</div>

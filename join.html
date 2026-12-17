@@ -1,60 +1,79 @@
 ---
 layout: default
 header_image: "/assets/images/bg/bg-portfolio.jpg"
-title: "Join Us"
-description: "Learn how to join INCOSE and become a member of MENACOSE Chapter."
+title: "Join INCOSE MENA"
+eyebrow: "Membership"
+description: "Become part of the systems engineering community in the Middle East & North Africa in three simple steps."
+hide_cta: true
 ---
 
 {% include page_header.html %}
 
 <section class="section">
-	<div class="container">
-		<div class="row justify-content-center">
-			<div class="col-lg-8">
-				<h2 class="mb-4">How to Join MENACOSE</h2>
-				
-				<div class="mb-5">
-					<h4 class="mb-3">Step 1: Join INCOSE</h4>
-					<p>To become a member of the INCOSE MENA Chapter, you must first join the International Council on Systems Engineering (INCOSE). INCOSE membership provides you with:</p>
-					<ul>
-						<li>Access to systems engineering knowledge and resources</li>
-						<li>Networking opportunities with professionals worldwide</li>
-						<li>Professional development and certification programs</li>
-						<li>Participation in working groups and technical activities</li>
-					</ul>
-					<p><a href="https://www.incose.org/membership" target="_blank" class="btn btn-primary mt-3">Join INCOSE</a></p>
-				</div>
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">How to join</p>
+      <h2 class="section-title">Three steps to membership</h2>
+    </div>
 
-				<div class="mb-5">
-					<h4 class="mb-3">Step 2: Select the MENA Chapter</h4>
-					<p>During the INCOSE membership registration process, you will be able to choose your local chapter. Select the <strong>MENA Chapter</strong> to connect with systems engineering professionals in the Middle East and North Africa region.</p>
-					<p>You can also visit our chapter page directly:</p>
-					<p><a href="https://www.incose.org/communities/chapters/emea-sector/mena" target="_blank" class="btn btn-outline-primary mt-3">Visit INCOSE MENA Chapter Page</a></p>
-				</div>
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <div class="step-card">
+          <span class="step-card__num">1</span>
+          <h3 class="step-card__title">Join INCOSE</h3>
+          <p>Membership of the INCOSE MENA chapter starts with membership of the International Council on Systems Engineering, which gives you:</p>
+          <ul class="check-list">
+            <li>Systems engineering knowledge and resources</li>
+            <li>A worldwide professional network</li>
+            <li>Professional development and certification</li>
+            <li>Working groups and technical activities</li>
+          </ul>
+          <a href="https://www.incose.org/membership" target="_blank" rel="noopener" class="btn btn-primary">Join INCOSE</a>
+        </div>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <div class="step-card">
+          <span class="step-card__num">2</span>
+          <h3 class="step-card__title">Select the MENA chapter</h3>
+          <p>During INCOSE membership registration you choose your local chapter. Select the <strong>MENA Chapter</strong> to connect with systems engineering professionals across the Middle East &amp; North Africa.</p>
+          <a href="https://www.incose.org/communities/chapters/emea-sector/mena" target="_blank" rel="noopener" class="btn btn-outline-primary">INCOSE MENA chapter page</a>
+        </div>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <div class="step-card">
+          <span class="step-card__num">3</span>
+          <h3 class="step-card__title">Get involved</h3>
+          <p>Once you are a member you can:</p>
+          <ul class="check-list">
+            <li>Attend chapter meetings and events</li>
+            <li>Join working groups aligned with your interests</li>
+            <li>Share knowledge in technical discussions</li>
+            <li>Contribute to chapter initiatives</li>
+            <li>Network with fellow practitioners</li>
+          </ul>
+          <a href="{{ '/tag/events/' | relative_url }}" class="btn btn-outline-primary">Browse events</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-				<div class="mb-5">
-					<h4 class="mb-3">Step 3: Get Involved</h4>
-					<p>Once you've joined INCOSE and selected the MENA Chapter, you can:</p>
-					<ul>
-						<li>Attend chapter meetings and events</li>
-						<li>Join working groups aligned with your interests</li>
-						<li>Participate in technical discussions and knowledge sharing</li>
-						<li>Contribute to chapter initiatives and projects</li>
-						<li>Network with fellow systems engineering professionals</li>
-					</ul>
-				</div>
-
-				<div class="mb-5 p-4 bg-light">
-					<h2 class="mb-3">Volunteer with INCOSE MENA</h2>
-					<p>Help guide the Chapter's next stage of development. We invite expressions of interest for the voluntary Chapter Secretary role, supporting governance, meeting records, and coordination across our remote leadership team.</p>
-					<a href="{{ '/volunteer/chapter-secretary/' | relative_url }}" class="btn btn-primary mt-3">View Secretary Opportunity</a>
-				</div>
-
-				<div class="alert alert-info">
-					<h5>Questions?</h5>
-					<p class="mb-0">If you have any questions about joining MENACOSE, please <a href="/contact.html">contact us</a> and we'll be happy to help!</p>
-				</div>
-			</div>
-		</div>
-	</div>
+<section class="section section--surface">
+  <div class="container">
+    <div class="callout mb-4">
+      <div>
+        <p class="eyebrow mb-2">Volunteer with us</p>
+        <h2 class="h4">Help guide the chapter's next stage</h2>
+        <p class="mb-0">We invite expressions of interest for the voluntary Chapter Secretary role, supporting governance, meeting records, and coordination across our remote leadership team.</p>
+      </div>
+      <a href="{{ '/volunteer/chapter-secretary/' | relative_url }}" class="btn btn-primary">View the role</a>
+    </div>
+    <div class="callout callout--quiet">
+      <div>
+        <h2 class="h5">Questions about joining?</h2>
+        <p class="mb-0">We're happy to help. Get in touch and a member of the team will reply.</p>
+      </div>
+      <a href="{{ '/contact' | relative_url }}" class="btn btn-outline-primary">Contact us</a>
+    </div>
+  </div>
 </section>

@@ -2,12 +2,12 @@
 <html lang="en">
 {% include head.html %}
 
-<body data-spy="scroll" data-target="#ftco-navbar-spy" data-offset="0" class="">
-
-   {% include header.html %}
-   {{content}}
-   {% include footer.html %}
-
+<body class="{{ page.body_class }}">
+	{% include header.html %}
+	<main id="main">
+		{{ content }}
+	</main>
+	{% include footer.html %}
 </body>
 
 </html>

@@ -1,137 +1,91 @@
-
-################## Hero Area #######################
-hero_area:
-  slides:
-    - title : "Join INCOSE MENA [MENACOSE]"
-      image : "/assets/images/bg/banner-2.png"
-      content : "Shape the Future of [Systems] Engineering in the MENA Region."
-      button:
-        enable : true
-        label : "Join Us Now!"
-        link : "/join-us"
-    - title : "Call for Corporate Partnerships"
-      image : "/assets/images/bg/banner-2.png"
-      content : "Make an impact that lasts! Let's collaborate to bring systems engineering practcies into action in our MENA region."
-      button:
-        enable : true
-        label : "Be a Partner Now!"
-        link : "/about"
-    - title : "Boost Your Career with SEP Certification"
-      image : "/assets/images/bg/banner-2.png"
-      content : "Gain formal recognition through INCOSE's Systems Engineering Professional (SEP) certification program [ASEP, CSEP, or ESEP] to advance your career."
-      button:
-        enable : true
-        label : "Get Certified Now!"
-        link : "/services"
+################## Hero #######################
+hero:
+  eyebrow: "The INCOSE chapter for the Middle East & North Africa"
+  title: "Shaping the future of systems engineering in MENA"
+  content: "INCOSE MENA connects engineers, researchers, and organisations across the region to grow systems engineering practice, education, and professional recognition."
+  image: "/assets/images/banner/mena.jpg"
+  primary_button:
+    label: "Join INCOSE MENA"
+    link: "/join"
+  secondary_button:
+    label: "Explore events"
+    link: "/tag/events/"
+  # Optional highlighted post shown beside the hero (use the post's URL)
+  featured_post: "/systems-engineering-summit-egypt-2027"
 
 ###################### Services #####################
 services:
-- title : "Events"
-  icon : "ti-calendar"  
-  content : "Regular webinars, virtual meetups, regional events in MENA, global events as part of INCOSE international."
-
-- title : "Working Groups"
-  icon : "ti-target"
-  content : "Offering a platform for proffesionals to actively participaate in shaping the state-of-the-art systems engineering practices."
-
-- title : "Certification"
-  icon : "ti-medall"
-  content : "Gain formal recognition through INCOSE's Systems Engineering Professional (SEP) certification program [ASEP, CSEP, or ESEP] to advance your career."
-
-- title : "Networking"
-  icon : "ti-thought"
-  content : "Tap into INCOSE's regional as well as global network to connect with peers in industry, academia, and public sector."
-
-- title : "Corporate Partnerships"
-  icon : "ti-cup"
-  content : "Make an impact that lasts! Let's collaborate to bring systems engineering practcies into action in our MENA region."
-
-- title : "SE Education"
-  icon : "ti-ruler-pencil"
-  content : "We advocate for the promotion systems engineering by making it part of academic curriculum and encourage students pursuing career in systems engineering."
-
-
-
-################## About ###########################
-about:
-  enable : true
-  subtitle : "About Us"
-  title : "We are Design & <br>Development Team."
-  video_thumb : "/assets/images/about/about.jpg"
-  video_url : "https://www.youtube.com/watch?v=jrkvirglgaQ"
-  content : "Dolor sit amet consectetur elit sed do eiusmod tempor incididunt labore et dolore magna aliqua enim minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip commodo consequat.duis aute irure.
-  
-
-  Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
-  "
-  button:
-    enable : true
-    label : "Purchase now"
-    link : "/pricing"
-
+  eyebrow: "What we do"
+  title: "Programmes for every stage of your career"
+  item:
+    - title: "Events"
+      icon: "ti-calendar"
+      link: "/tag/events/"
+      content: "Expert talks, informal Qahwa gatherings, regional summits, and global INCOSE events."
+    - title: "Working Groups"
+      icon: "ti-layers-alt"
+      link: "/services/groups"
+      content: "Collaborate with peers to shape systems engineering practice and address regional challenges."
+    - title: "Certification"
+      icon: "ti-medall"
+      link: "/services/certification"
+      content: "Gain formal recognition through INCOSE's ASEP, CSEP, and ESEP certification programme."
+    - title: "Networking"
+      icon: "ti-world"
+      link: "/services/networking"
+      content: "Connect with practitioners across industry, academia, and government — in the region and worldwide."
+    - title: "Corporate Partnerships"
+      icon: "ti-briefcase"
+      link: "/contact"
+      content: "Partner with us to bring systems engineering practice into action across the MENA region."
+    - title: "Publications"
+      icon: "ti-write"
+      link: "/services/publications"
+      content: "Share your research through INCOSE conferences and regional studies of systems engineering practice."
 
 ###################### Statistics #########################
 statistics:
-  enable : true
-  bg_image : "/assets/images/bg/cta-bg.png"
+  enable: true
   item:
-  - name : "members"
-    icon : "ti-briefcase"
-    value : "100"
-  - name : "events"
-    icon : "ti-calendar"
-    value : "10+"
-  - name : "working groups"
-    icon : "ti-target"
-    value : "2"
-  - name : "MENA countries represented"
-    icon : "ti-unlock"
-    value : "7+"  
-  - name : "certified professionals"
-    icon : "ti-medall"
-    value : "50+"
-
-
-######################### Testimonail ####################
-
-
-###################### Clients ######################
-
-    
+    - name: "Members"
+      value: "100"
+    - name: "Events hosted"
+      value: "10+"
+    - name: "MENA countries represented"
+      value: "7+"
+    - name: "Certified professionals"
+      value: "50+"
+    - name: "Working groups"
+      value: "2"
 
 ###################### Team ######################
 team:
-  enable : true
+  enable: true
   item:
-  - name : "Maged Elaasar"
-    designation : "President"
-    image : "/assets/images/team/Maged.png"
-    link: "https://www.linkedin.com/in/magedelaasar/"
-    
-  - name : "Bassem Hassan"
-    designation : "Vice President"
-    image : "/assets/images/team/Bassem.png"
-    link: "https://www.linkedin.com/in/drbassemhassan?originalSubdomain=de"
-    
-  - name : "Mohamed Adel"
-    designation : "Programs"
-    image : "/assets/images/team/Mohamed.png"
-    link: "https://www.linkedin.com/in/mohamed-adel-3167a41a7/"
-    
-  - name : "Moataz Hassan"
-    designation : "SE Education"
-    image : "/assets/images/team/Moataz.png"
-    link: "https://www.linkedin.com/in/moataz-hassan-50aab31a6/"
-    
-  - name : "Mahmoud Fouda"
-    designation : "Finance"
-    image : "/assets/images/team/Mahmoud.png"
-    link: "https://www.linkedin.com/in/mahmoudfooda/"
-
-  - name : "Omar Hussein"
-    designation : "Communications & PR"
-    image : "/assets/images/team/Omar.png"
-    link: "https://www.linkedin.com/in/omar-hussein-84611a183/"
+    - name: "Maged Elaasar"
+      designation: "President"
+      image: "/assets/images/team/portraits/maged.png"
+      link: "https://www.linkedin.com/in/magedelaasar/"
+    - name: "Bassem Hassan"
+      designation: "Vice President"
+      image: "/assets/images/team/portraits/bassem.png"
+      link: "https://www.linkedin.com/in/drbassemhassan"
+    - name: "Mohamed Adel"
+      designation: "Programs"
+      image: "/assets/images/team/portraits/mohamed.png"
+      link: "https://www.linkedin.com/in/mohamed-adel-3167a41a7/"
+    - name: "Moataz Hassan"
+      designation: "SE Education"
+      image: "/assets/images/team/portraits/moataz.png"
+      link: "https://www.linkedin.com/in/moataz-hassan-50aab31a6/"
+    - name: "Mahmoud Fouda"
+      designation: "Finance"
+      image: "/assets/images/team/portraits/mahmoud.png"
+      link: "https://www.linkedin.com/in/mahmoudfooda/"
+    - name: "Omar Hussein"
+      designation: "Communications & PR"
+      image: "/assets/images/team/portraits/omar.png"
+      link: "https://www.linkedin.com/in/omar-hussein-84611a183/"
 
 ################## Events ###########################
 calendar_feed:
@@ -140,10 +94,4 @@ calendar_feed:
   url : ""
   timezone : "Europe/Berlin"
 
-events:
-  - title : "Test Shared Mailbox"
-    date : "2026-05-08T20:00:00"
-    end_date : "2026-05-08T21:00:00"
-    description : "الأعضاء الكرام في إنكوزي مينا، يسرّنا في إنكوزي مينا دعوتكم لحضور الجلسة القادمة من فريق عمل ترجمة مرجع إنكوزي لهندسة النظم (INCOSE Systems Engineering Handbook) إلى اللغة العربية، وذلك استكمالًا للانطلاقة الناجحة..."
-    location : "Microsoft Teams Meeting;"
-    link : "/test-shared-mailbox.html"
+events: []

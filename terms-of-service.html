@@ -1,59 +1,37 @@
 ---
 layout: default
-header_image: "/assets/images/bg/about-bg.jpg"
-title: "Terms of Service"
-description: "Dolor sit amet consectetur elit sed do eiusmod tempor incididunt labore et dolore magna aliqua enim ad minim veniam quis."
+title: "Terms of Use"
+eyebrow: "Legal"
+description: "The terms that apply when you use the INCOSE MENA website."
+hide_cta: true
 ---
 
 {% include page_header.html %}
-<!-- About Start -->
-<section class="section about overflow-hidden">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-5">
-				<div class="about-img">
-					<img src="{{'/assets/images/about/about.jpg' | relative_url}}" alt="" class="img-fluid w-100"/>
-					<div class="video-play">
-						<div class="play-bg">
-							<a class="popup-youtube" href="https://www.youtube.com/watch?v=jrkvirglgaQ"><i class="fa fa-play"></i></a>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="col-lg-6 col-md-7 offset-lg-1 mt-5 mt-md-0">
-				<span class="text-color h5 text-uppercase">INCOSE MENA (MENACOSE)</span>
-				<h3 class="mb-4 mt-3">We are a Chapter of INCOSE in the MENA Region</h3>
-				<p>Dolor sit amet consectetur elit sed do eiusmod tempor incididunt labore et dolore magna aliqua enim minim
-					veniam quis nostrud exercitation ullamco laboris nisi ut aliquip commodo consequat.duis aute irure. </p>
-				<p class="mb-5">Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id
-					est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
 
-				<a href="#" class="btn btn-primary">Contact Us</a>
-			</div>
-		</div>
-	</div>
+<section class="section section--article">
+  <div class="container">
+    <article class="article prose">
+      <p class="text-muted">Last updated: 17 December 2026</p>
+
+      <p>This website is operated by INCOSE MENA (MENACOSE), a volunteer-led chapter of the International Council on Systems Engineering (INCOSE). By using it you agree to these terms.</p>
+
+      <h2>Use of content</h2>
+      <p>Content on this site is provided for general information about the chapter and its activities. You are welcome to share links to our pages. Please do not reproduce substantial portions of the content, logos, or images without permission. INCOSE names and marks belong to INCOSE.</p>
+
+      <h2>Accuracy</h2>
+      <p>We work to keep information — including event dates, speakers, and venues — accurate and up to date, but details may change. Please check the relevant event page or contact us before making travel or other arrangements.</p>
+
+      <h2>External links and services</h2>
+      <p>This site links to and embeds services operated by others, such as INCOSE, LinkedIn, YouTube, and online form providers. We are not responsible for their content or practices, and their own terms apply.</p>
+
+      <h2>Events and registrations</h2>
+      <p>Registering for an event does not by itself guarantee a place, particularly for in-person events with limited capacity. Additional terms may be given on the event page or registration form.</p>
+
+      <h2>Liability</h2>
+      <p>The site is provided "as is". To the extent permitted by law, INCOSE MENA and its volunteers are not liable for any loss arising from use of the site or reliance on its content.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about these terms can be sent to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. See also our <a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a>.</p>
+    </article>
+  </div>
 </section>
-<!-- About End -->
-
-<!-- Service Start -->
-<section class="section service bg-secondary position-relative">
-	<img src="{{'/assets/images/bg/feature-bg.png' | relative_url}}" alt="" class="overlay-shape">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-7">
-				<span class="h5 text-color text-uppercase">
-					services
-				</span>
-				<h3 class="mb-5 mt-2 text-white">We Provide in MENA Region</h3>
-			</div>
-		</div>
-		{% include services.html %}
-	</div>
-</section>
-<!-- Service End -->
-
-
-<!-- Call To action Start -->
-{% include call_to_action.html %}
-<!-- Call to action End -->
-

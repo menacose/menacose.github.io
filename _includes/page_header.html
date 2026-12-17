@@ -1,10 +1,21 @@
-<section class="page-title header-padding" style="background-image:url({% if page.header_image %}{{page.header_image | relative_url}} {% else %} {{site.cover_image}} {% endif %});background-size:cover">
+{% comment %}
+  Shared page header. Reads page.title, page.description, page.eyebrow, page.header_image.
+  Optional include params: title, description, eyebrow, image, meta (HTML string), size ('lg').
+{% endcomment %}
+{% assign ph_title = include.title | default: page.title %}
+{% assign ph_desc = include.description | default: page.description %}
+{% assign ph_eyebrow = include.eyebrow | default: page.eyebrow %}
+{% assign ph_image = include.image | default: page.header_image | default: site.cover_image %}
+{% assign ph_first = ph_image | slice: 0 %}
+{% unless ph_first == '/' %}{% assign ph_image = '/' | append: ph_image %}{% endunless %}
+<header class="page-hero{% if include.size %} page-hero--{{ include.size }}{% endif %}">
+  <div class="page-hero__media" style="background-image:url('{{ ph_image | relative_url }}')" aria-hidden="true"></div>
   <div class="container">
-    <div class="row">
-      <div class="col-lg-6">
-          <h2 class="text-capitalize mb-2 text-lg text-white">{{page.title}}</h2>
-           <p class="text-white">{{page.description}}</p>
-      </div>
+    <div class="page-hero__inner">
+      {% if ph_eyebrow %}<p class="eyebrow eyebrow--light">{{ ph_eyebrow }}</p>{% endif %}
+      <h1 class="page-hero__title">{{ ph_title }}</h1>
+      {% if include.meta %}<div class="page-hero__meta">{{ include.meta }}</div>{% endif %}
+      {% if ph_desc and include.hide_description == nil %}<p class="page-hero__lead">{{ ph_desc }}</p>{% endif %}
     </div>
   </div>
-</section>
+</header>

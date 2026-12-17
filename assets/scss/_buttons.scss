@@ -1,80 +1,87 @@
 .btn {
-  padding: 12px 35px;
-  border-radius: 3px;
-  font-size: 16px;
-  display: inline-block;
-  font-weight: 500;
-  text-transform: capitalize;
-  transition: all .3s ease;
-  border: 1px solid;
-  position: relative;
-  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .8rem 1.5rem;
+  border: 1.5px solid transparent;
+  border-radius: $radius-sm;
+  font-family: $heading-font;
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: .005em;
+  text-transform: none;
+  white-space: nowrap;
+  transition: background-color .2s $ease, border-color .2s $ease, color .2s $ease, transform .2s $ease, box-shadow .2s $ease;
   cursor: pointer;
 
-  &:focus {
-    outline: 0px;
-    box-shadow: none !important;
-  }
-
-  &:active {
-    box-shadow: none;
-  }
+  &:hover { transform: translateY(-1px); text-decoration: none; }
+  &:active { transform: translateY(0); }
+  &:focus { box-shadow: none; }
+  &:focus-visible { outline: 3px solid rgba($coral-500, .45); outline-offset: 2px; }
 }
 
-.btn-primary {
-  background: $primary-color;
-  color: $white;
-  border-color: $primary-color;
+.btn-sm { padding: .55rem 1.1rem; font-size: .875rem; }
+.btn-lg { padding: 1rem 1.75rem; font-size: 1rem; }
 
-  &:hover,
-  &:active,
-  &.focus,
-  &.active {
-    background: $secondary-color !important;
-    border-color: $secondary-color !important;
-    color: $white !important;
+.btn-primary {
+  background: $coral-500;
+  border-color: $coral-500;
+  color: $white;
+  box-shadow: 0 8px 20px -8px rgba($coral-500, .7);
+
+  &:hover, &:focus, &:active, &.active,
+  &:not(:disabled):not(.disabled):active {
+    background: $coral-600;
+    border-color: $coral-600;
+    color: $white;
   }
 }
 
 .btn-secondary {
-  background: $secondary-color;
-  border-color: $secondary-color;
+  background: $navy-800;
+  border-color: $navy-800;
   color: $white;
 
-  &:hover,
-  &:active,
-  &.focus,
-  &.active {
-    background: $primary-color !important;
-    border-color: $primary-color !important;
-    color: $white !important;
+  &:hover, &:focus, &:active, &.active {
+    background: $navy-700;
+    border-color: $navy-700;
+    color: $white;
   }
 }
 
 .btn-outline-primary {
-  border-color: $primary-color;
-  color: $primary-color;
+  background: transparent;
+  border-color: $line;
+  color: $ink;
 
-  &:hover,
-  &:active,
-  &.focus,
-  &.active {
-    background: $primary-color !important;
-    color: $white !important;
-    border-color: $primary-color !important;
+  &:hover, &:focus, &:active, &.active,
+  &:not(:disabled):not(.disabled):active {
+    background: $white;
+    border-color: $coral-500;
+    color: $coral-700;
   }
 }
 
-.btn-solid-border {
-  border: 2px solid $border-color;
-  color: $black;
+.btn-ghost-light {
+  background: rgba($white, .06);
+  border-color: rgba($white, .35);
+  color: $white;
+  backdrop-filter: blur(6px);
 
-  &:hover,
-  &:active,
-  &.focus,
-  &.active {
-    background: $primary-color;
-    color: $white !important;
-    border-color: $primary-color;
+  &:hover, &:focus, &:active {
+    background: rgba($white, .14);
+    border-color: $white;
+    color: $white;
   }
+}
+
+// Legacy class used in some content
+.btn-main { @extend .btn-primary; }
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
 }

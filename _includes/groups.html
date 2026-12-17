@@ -1,17 +1,35 @@
-<!-- Groups Start -->
-<section class="section portfolio">
-	<div class="container">
-		<div class="row justify-content-center">
-			<div class="col-lg-10 text-center">
-				<span class="h5 text-color text-uppercase">
-					our working groups
-				</span>
-				<h3 class="mb-5 mt-2">Browse Our Working Groups</h3>
-			</div>
-		</div>
-		<div class="row shuffle-wrapper portfolio-gallery">
-			{% include group_loop.html %}
-		</div>
-	</div>
+<section class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Get involved</p>
+      <h2 class="section-title">Build the community with us</h2>
+      <p class="section-lead">INCOSE MENA is run by volunteers. There are many ways to contribute your expertise and grow your network.</p>
+    </div>
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <a class="involve-card" href="{{ '/services/groups' | relative_url }}">
+          <span class="involve-card__num">01</span>
+          <h3 class="involve-card__title">Join a working group</h3>
+          <p>Contribute to the Sub-Chapter Framework, the Arabic translation of the INCOSE SE Handbook, and other regional initiatives.</p>
+          <span class="link-arrow">Working groups</span>
+        </a>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <a class="involve-card" href="{{ '/subchapters' | relative_url }}">
+          <span class="involve-card__num">02</span>
+          <h3 class="involve-card__title">Found a sub-chapter</h3>
+          <p>Bring INCOSE MENA to your country, company, or industry and lead on-the-ground activities for your local community.</p>
+          <span class="link-arrow">Sub-chapters</span>
+        </a>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <a class="involve-card" href="{{ '/events/expert-talks' | relative_url }}">
+          <span class="involve-card__num">03</span>
+          <h3 class="involve-card__title">Speak at an event</h3>
+          <p>Share your experience in an Expert Talk or host a Qahwa Gathering on a topic you care about.</p>
+          <span class="link-arrow">Expert talks</span>
+        </a>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- Groups End -->

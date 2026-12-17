@@ -2,91 +2,49 @@
 layout: default
 header_image: "/assets/images/bg/contactus.jpg"
 title: "Contact Us"
-description: "Reach out to us for any inquiries, collaborations, or support. We're here to connect and assist you."
+eyebrow: "Get in touch"
+description: "Questions, partnerships, or ideas for collaboration? We'd love to hear from you."
 ---
 
 {% include page_header.html %}
 
-<section class="contact-form-wrap section">
-	<div class="container">
-		<div class="row justify-content-center align-items-center bg-gray">
-			<div class="col-lg-10">
-				<div class="contact-content pl-lg-5 mb-5 mb-lg-0">
-					<h3 class="mb-4 font-weight-bold">Contact Information</h3>
-					<p>For any inquiries, collaborations, or support, feel free to reach out to us. INCOSE MENA is dedicated to fostering connections and advancing systems engineering excellence across the region. Whether you have questions about our initiatives, want to join our community, or need assistance, we are here to help. Contact us through the details provided below or use the form to send us a message directly.</p>
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4">
+        <a class="contact-card" href="mailto:{{ site.email }}">
+          <span class="icon-badge"><i class="ti-email" aria-hidden="true"></i></span>
+          <h2 class="contact-card__title">Email</h2>
+          <p>The quickest way to reach the leadership team for enquiries, partnerships, and support.</p>
+          <span class="contact-card__value">{{ site.email }}</span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <a class="contact-card" href="https://www.linkedin.com/company/incose-mena/" target="_blank" rel="noopener">
+          <span class="icon-badge"><i class="ti-linkedin" aria-hidden="true"></i></span>
+          <h2 class="contact-card__title">LinkedIn</h2>
+          <p>Follow us for event announcements, news, and community highlights, or send us a message.</p>
+          <span class="contact-card__value">INCOSE MENA</span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-12 mb-4">
+        <a class="contact-card" href="https://www.youtube.com/@MENACOSE" target="_blank" rel="noopener">
+          <span class="icon-badge"><i class="ti-youtube" aria-hidden="true"></i></span>
+          <h2 class="contact-card__title">YouTube</h2>
+          <p>Watch recordings of our expert talks and community sessions.</p>
+          <span class="contact-card__value">@MENACOSE</span>
+        </a>
+      </div>
+    </div>
 
-					<div class="row mt-5">
-						<div class="col-lg-4">
-							<div class="contact-info mt-3">
-								<i class="ti-location-pin text-color"></i>
-								<div class="info">
-									<h4>Our Address</h4>
-									<p>Currently, we operate as an Online Chapter.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-lg-4">
-							<div class="contact-info mt-3">
-								<i class="ti-linkedin text-color"></i>
-								<div class="info">
-									<h4>Connect with Us</h4>
-									<p><a href="https://www.linkedin.com/company/incose-mena" target="_blank" style="text-decoration: underline; color: inherit !important;">Visit our LinkedIn Page</a></p>
-								</div>
-							</div>
-						</div>
-						<div class="col-lg-4">
-							<div class="contact-info mt-3">
-								<i class="ti-email text-color"></i>
-								<div class="info">
-									<h4>Email Us</h4>
-									<p>mena@incose.net</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<!-- Map Start -->
-		<div class="row">
-			<div class="col-lg-12 col-md-12 col-sm-12">
-				<div class="google-map position-relative my-5">
-					<div id="map" data-latitude="51.507351" data-longitude="-0.127758" data-marker="{{'/assets/images/marker.png' | relative_url}}">
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Map ENd -->
-
-		<div class="row justify-content-center">
-			<div class="col-lg-10 mt-4">
-				<div class="contact-form">
-					<h3 class="mb-4 font-weight-bold">Get In Touch</h3>
-					<form class="contact__form" method="post" action="{{site.contact_form_action}}">
-						<!-- form message -->
-						<div class="row">
-							<div class="col-lg-6">
-								<div class="form-group">
-									<input class="form-control" type="text" name="name" id="name" placeholder="Name*">
-								</div>
-							</div>
-							<div class="col-lg-6">
-								<div class="form-group">
-									<input class="form-control" type="text" name="email" id="email" placeholder="Email*">
-								</div>
-							</div>
-							<div class="col-12">
-								<textarea class="form-control mt-3 mb-4" name="message" id="message" cols="30" rows="6"
-									placeholder="Message"></textarea>
-								<button type="submit" class="btn btn-primary" value="Submit Message"> Submit Message</button>
-							</div>
-						</div>
-					</form>
-				</div>
-			</div>
-		</div>
-	</div>
+    <div class="callout mt-3">
+      <div>
+        <h2 class="h5">Where we are</h2>
+        <p class="mb-0">INCOSE MENA currently operates as an online chapter serving members across the Middle East &amp; North Africa. In-person activities are organised through events and sub-chapters.</p>
+      </div>
+      <a href="{{ '/subchapters' | relative_url }}" class="btn btn-outline-primary">About sub-chapters</a>
+    </div>
+  </div>
 </section>
 
 {% include call_to_action.html %}

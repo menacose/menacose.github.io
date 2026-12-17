@@ -1,27 +1,25 @@
-#Please use the main menu items under the "name"
+# Main menu. An item with `button: true` is rendered as the highlighted call-to-action.
 main:
   - name: Home
-    url: /index
+    url: /
   - name: About
-    url: "/"
     submenu:
       - name: INCOSE MENA
         url: /about
       - name: Leadership Team
         url: /team
-      - name: Sub Chapters
+      - name: Sub-Chapters
         url: /subchapters
       - name: Newsletters
-        url: /tag/newsletters
+        url: /tag/newsletters/
       - name: Announcements
-        url: /tag/announcements
+        url: /tag/announcements/
       - name: Contact Us
         url: /contact
   - name: Events
-    url: /
     submenu:
-      - name: Browse
-        url: /tag/events
+      - name: All Events
+        url: /tag/events/
       - name: Calendar
         url: /events/calendar
       - name: Expert Talks
@@ -29,7 +27,6 @@ main:
       - name: Qahwa Gatherings
         url: /events/qahwa-gatherings
   - name: Services
-    url: /
     submenu:
       - name: Certification
         url: /services/certification
@@ -43,21 +40,34 @@ main:
     url: /wiki
   - name: Join Us
     url: /join
+    button: true
 
-########## footer menu ###############
+########## Footer columns ###############
 footer:
-  - name: Events
-    url: /tag/events
-  - name: Working Groups
-    url: /services/working-groups
-  - name: Contact Us
-    url: /contact
-  - name: Join Us
-    url: /join
+  - title: Chapter
+    links:
+      - name: About INCOSE MENA
+        url: /about
+      - name: Leadership Team
+        url: /team
+      - name: Sub-Chapters
+        url: /subchapters
+      - name: Newsletters
+        url: /tag/newsletters/
+  - title: Get involved
+    links:
+      - name: Events
+        url: /tag/events/
+      - name: Working Groups
+        url: /services/groups
+      - name: Certification
+        url: /services/certification
+      - name: Join Us
+        url: /join
 
 ############## Bottom menu ###############
 bottom:
-  - name: Terms of Service
+  - name: Terms of Use
     link: "/terms-of-service"
   - name: Privacy Policy
     link: "/privacy-policy"

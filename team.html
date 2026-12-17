@@ -2,49 +2,29 @@
 layout: default
 header_image: "/assets/images/banner/team.jpg"
 title: "Leadership Team"
-description: "Meet the dedicated leadership team driving the vision and mission of INCOSE MENA, fostering collaboration and advancing systems engineering excellence in the region."
+eyebrow: "About us"
+description: "Meet the volunteer board driving the vision and mission of INCOSE MENA."
 ---
 
 {% include page_header.html %}
 
-<!-- Team Start -->
-<section class="section team-2">
-	<div class="container">
-		<div class="row justify-content-center">
-			<div class="col-lg-7 text-center">
-				<span class="h5 text-color text-uppercase">
-					Board of Directors of INCOSE MENA
-				</span>
-				<h3 class="mb-5 mt-2">Meet Our Leadership Team</h3>
-			</div>
-		</div>
+<section class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Board of directors</p>
+      <h2 class="section-title">The people behind INCOSE MENA</h2>
+    </div>
+    {% include team_grid.html cols="col-lg-4 col-md-4 col-6" %}
 
-		<div class="row">
-			{% assign team = site.data.homepage.team %}
-			{% for item in team.item %}
-			<div class="col-md-3 col-sm-6 mb-4">
-				<div class="team-item position-relative">
-					<img src="{{item.image | relative_url }}" alt="" class="img-fluid w-100">
-					<div class="team-overlay-content px-4 py-3">
-						<h5 class="mb-0 text-white"><a href="{{item.link}}" class="text-white" style="text-decoration: underline; color: inherit !important;">{{item.name}}</a></h5>
-						<p>{{item.designation}}</p>
-					</div>
-				</div>
-			</div>
-			{% endfor %}
-		</div>
-		<div class="row justify-content-center mt-4">
-			<div class="col-lg-8 text-center p-4 bg-light">
-				<h4>Chapter Secretary — Volunteer Opportunity</h4>
-				<p>We thank our outgoing Chapter Secretary, Hassan Mohamed, for his contributions as part of our founding leadership team. We are now inviting expressions of interest for the role.</p>
-				<p><a href="{{ '/thank-you-hassan-mohamed' | relative_url }}">Read our thank-you and announcement &rarr;</a></p>
-				<a class="btn btn-main" href="{{ '/volunteer/chapter-secretary/' | relative_url }}">View the Secretary Role</a>
-			</div>
-		</div>
-	</div>
+    <div class="callout mt-4">
+      <div>
+        <p class="eyebrow mb-2">Volunteer opportunity</p>
+        <h2 class="h4">Chapter Secretary</h2>
+        <p class="mb-0">We thank our outgoing Chapter Secretary, Hassan Mohamed, for his contributions as part of our founding leadership team, and invite expressions of interest for the role. <a href="{{ '/thank-you-hassan-mohamed' | relative_url }}">Read the announcement</a>.</p>
+      </div>
+      <a class="btn btn-primary" href="{{ '/volunteer/chapter-secretary/' | relative_url }}">View the role</a>
+    </div>
+  </div>
 </section>
-<!-- Team End -->
 
-<!-- Call To action Start -->
 {% include call_to_action.html %}
-<!-- Call to action End -->

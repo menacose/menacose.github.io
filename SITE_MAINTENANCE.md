@@ -2,64 +2,56 @@
 
 This file is a quick reference for common MENACOSE website maintenance tasks.
 
+## Design System
+
+All pages share one visual system. Use the existing building blocks instead of inline styles.
+
+Styles live in `assets/scss/`:
+
+- `_variables.scss` – brand tokens (navy, coral, gold, text colours, radii, shadows, fonts)
+- `_typography.scss`, `_buttons.scss`, `_common.scss` – base elements, buttons, sections, eyebrows, chips
+- `_theme.scss` – shared components: navigation, page header, home hero, cards, stats band, call-to-action, footer, article/prose
+- `_pages.scss` – page-specific components (about, join, contact, certification, working groups, calendar, event landing page)
+- `_overrides.scss` – small one-off fixes only
+
+Reusable includes in `_includes/`:
+
+- `page_header.html` – the navy header used on every inner page. Set `title`, `eyebrow`, `description`, and `header_image` in the page front matter. The image is automatically tinted to match the brand.
+- `post_card.html` – the card used for news/event listings (`{% include post_card.html post=post %}`)
+- `team_grid.html` – leadership portraits from `_data/homepage.yml`
+- `call_to_action.html` – the closing banner (configured under `cta:` in `_config.yml`; hide with `hide_cta: true`)
+- `article.html` – shared body for the `post`, `event`, and `newsletter` layouts
+
+Useful classes: `section`, `section--surface`, `section-head`, `eyebrow`, `section-title`, `btn btn-primary`, `btn btn-outline-primary`, `feature-tile`, `callout`, `prose`.
+
+### Posts
+
+Give each post an `image` (used for cards and social sharing) and a one-sentence `excerpt` (used on cards). Event posts can set `event_date` (and optionally `event_end_date`) so they appear on the Events Calendar.
+
+For a custom landing page (like the Summit), set `full_width: true` on an `event` post and compose the page from the components above.
+
+### Leadership portraits
+
+Portraits are square crops in `assets/images/team/portraits/` (480×480, head and shoulders). Add new ones in the same format and reference them from `team:` in `_data/homepage.yml`.
+
 ## Logo
 
-### Change the logo image
+The site uses a web-sized copy of the logo, `assets/images/logo-web.png` (640px wide). The full-resolution master is `assets/images/logo.png`.
 
-1. Put the new logo file in `assets/images/`
-2. Update these values in `_config.yml` if the filename changed:
+If the logo changes, export a new web copy (about 640px wide) and update `_config.yml`:
 
 ```yml
-logo: "/assets/images/logo.png"
-logo_icon: "/assets/images/logo.png"
+logo: "/assets/images/logo-web.png"
+logo_icon: "/assets/images/logo-web.png"
 ```
 
-Files that use the logo:
+The logo is used in `_includes/header.html` and `_includes/footer.html`. Its size is set by `.site-logo` / `.site-logo-footer` in `assets/scss/_theme.scss`.
 
-- `_includes/header.html`
-- `_includes/header_2.html`
-- `_includes/footer.html`
+## Images
 
-### Change the logo size
+Keep images web-sized: header photos around 1920px wide as JPEG (quality ~80), typically under 400 KB. Very large photos slow the site down considerably.
 
-Logo sizing is controlled in:
-
-- `assets/scss/templates/_menu.scss`
-
-Current rules:
-
-```scss
-.site-logo {
-  max-height: 64px;
-  width: auto;
-}
-
-.site-logo-footer {
-  max-height: 84px;
-}
-```
-
-Mobile sizes are also defined in the same file:
-
-```scss
-@include mobile {
-  .site-logo {
-    max-height: 52px;
-  }
-}
-
-@include mobile-xs {
-  .site-logo {
-    max-height: 48px;
-  }
-}
-```
-
-Guideline:
-
-- Increase `max-height` to make the logo bigger
-- Decrease `max-height` to make the logo smaller
-- Keep `width: auto` so the aspect ratio stays correct
+The default social-sharing image is `assets/images/social-card.jpg`.
 
 ## Favicon
 

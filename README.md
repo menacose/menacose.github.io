@@ -1,33 +1,10 @@
-# Dizer Jekyll
+# INCOSE MENA website
 
-Dizer Jekyll Creative Template ported from [Dizer HTML Template](https://themefisher.com/products/dizer/)
+Source for [www.menacose.org](https://www.menacose.org), the website of INCOSE MENA (MENACOSE), the Middle East & North Africa chapter of the International Council on Systems Engineering.
 
-![dizer-jekyll](https://demo.themefisher.com/thumbnails/dizer.png)
+The site is built with [Jekyll](https://jekyllrb.com) and served by GitHub Pages. It was originally based on the Dizer Jekyll template by Themefisher and has since been redesigned with its own design system.
 
-[Live Preview](http://demo.themefisher.com/dizer-jekyll/)
-
-## Setup
-
-To start your project, fork this repository
-After forking the repo, your site will be live immediately on your personal Github Pages account, e.g. `https://yourusername.github.io/your-repo-name/`.
-
-Make sure GitHub Pages is enabled for your repo. It might take some time for the site to propagate entirely.
-
-## Customize
-
-Things you can customize in `_data/settings.yml` (no HTML/CSS):
-
-- Theme General Settings ( name, logo, email, phone, address )
-- Hero Section
-- About Section
-- Team Section
-- Experience Section
-- Education Section
-- Services Section
-- Portfolio Section
-- Testimonials Section
-- Client Slider Section
-- Contact Section
+See [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md) for how to edit pages, posts, the leadership team, and styles.
 
 ## Deployment
 

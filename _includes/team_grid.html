@@ -1,0 +1,14 @@
+<div class="row justify-content-center">
+  {% for item in site.data.homepage.team.item %}
+  <div class="{{ include.cols | default: 'col-xl-2 col-lg-4 col-md-4 col-6' }} mb-4">
+    <figure class="person">
+      <div class="person__photo"><img src="{{ item.image | relative_url }}" alt="Portrait of {{ item.name }}" loading="lazy" width="480" height="480"></div>
+      <figcaption class="person__body">
+        <span class="person__name">{{ item.name }}</span>
+        <span class="person__role">{{ item.designation }}</span>
+        {% if item.link %}<a class="person__link" href="{{ item.link }}" target="_blank" rel="noopener" aria-label="{{ item.name }} on LinkedIn"><i class="ti-linkedin" aria-hidden="true"></i></a>{% endif %}
+      </figcaption>
+    </figure>
+  </div>
+  {% endfor %}
+</div>

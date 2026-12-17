@@ -1,12 +1,14 @@
 ---
 layout: event
 title: "Sub-Chapter Framework Working Group (SCFWG)"
-date: 2025-01-18
+date: 2026-02-15
 tags: events
 categories: [events]
 image: "/assets/images/blog/SCFWG_ExpertTalk_Maged_20260111_V03.png"
 author: "Omar Hussein"
 featured: true
+description: "An Expert Talk by Dr. Maged Elaasar introducing the vision, objectives, and structure of the MENACOSE Sub-Chaptering Framework."
+excerpt: "Dr. Maged Elaasar introduces the vision, objectives, and proposed structure of the MENACOSE Sub-Chaptering Framework."
 ---
 
 

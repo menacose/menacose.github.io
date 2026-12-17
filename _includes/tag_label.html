@@ -1,0 +1,6 @@
+{%- case include.tag -%}
+{%- when 'events' -%}Event
+{%- when 'newsletters' -%}Newsletter
+{%- when 'announcements' -%}Announcement
+{%- else -%}{{ include.tag | capitalize }}
+{%- endcase -%}

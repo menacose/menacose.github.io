@@ -1,12 +1,45 @@
-// Color Variables
+// ---------------------------------------------------------------------------
+// MENACOSE design tokens
+// Brand: deep navy + coral, with a warm gold accent used sparingly.
+// ---------------------------------------------------------------------------
 $white: #fff;
 $black: #000;
-$primary-color:#f57479;
-$secondary-color:#1f1f40;
-$extra-color:#934ae4;
-$border-color: #e5e5e5;
-$black-light:#848485;
-$yello:#ffc429;
-$blue: #470FA8;
-$heading-font:'Poppins', sans-serif;
-$body-font:'Open Sans', sans-serif;
+
+$navy-950: #0d0e26;
+$navy-900: #14152f;
+$navy-800: #1f1f40;   // brand navy
+$navy-700: #2b2c57;
+$navy-600: #3d3f73;
+
+$coral-500: #f57479;  // brand coral (fills, buttons, accents on dark)
+$coral-600: #e85a60;  // hover
+$coral-700: #c7434a;  // coral text on light backgrounds (AA contrast)
+$gold-400: #ffc429;
+
+$ink: #161833;        // headings
+$text: #474b63;       // body copy
+$muted: #6b7088;      // meta / secondary
+$line: #e3e5ee;       // borders
+$surface: #f5f6fa;    // soft section background
+$surface-2: #eef0f7;
+
+// Legacy names used by the original template partials
+$primary-color: $coral-500;
+$secondary-color: $navy-800;
+$extra-color: $navy-700;
+$border-color: $line;
+$black-light: $text;
+$yello: $gold-400;
+$blue: $navy-700;
+
+$heading-font: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$body-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$arabic-font: 'Noto Kufi Arabic', 'Inter', system-ui, sans-serif;
+
+$radius-sm: 8px;
+$radius: 14px;
+$radius-lg: 22px;
+$shadow-sm: 0 1px 2px rgba(20, 21, 47, .06), 0 2px 8px rgba(20, 21, 47, .05);
+$shadow: 0 10px 30px -12px rgba(20, 21, 47, .22);
+$shadow-lg: 0 30px 60px -20px rgba(20, 21, 47, .35);
+$ease: cubic-bezier(.2, .7, .2, 1);
