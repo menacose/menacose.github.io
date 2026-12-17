@@ -53,7 +53,11 @@ Together, let's shape the future of systems engineering in MENA!
 
 ### Registration
 
-Registration links will be added here when available. In-person attendance is subject to confirmation, with limited seats.
+- 🔗 [Individual registration &#124; تسجيل الأفراد](https://zfrmz.com/wzpTV2iFCYTq7k7wefsd)
+- 🏭 [Egyptian companies registration &#124; تسجيل الشركات المصرية وتقديم ملف الشركة](https://zfrmz.com/SSARvmX04MaW7eJZF40s)
+- 🌐 [Agenda and speakers &#124; الأجندة والمتحدثون](https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa)
+
+In-person attendance is subject to confirmation, with limited seats.
 
 [**#INCOSE**](https://www.linkedin.com/search/results/all/?keywords=%23incose&origin=HASH_TAG_FROM_FEED)
 [**#INCOSEMENA**](https://www.linkedin.com/search/results/all/?keywords=%23incosemena&origin=HASH_TAG_FROM_FEED)
