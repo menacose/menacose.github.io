@@ -16,7 +16,7 @@ layout: default_2
 				</div>
 				{% if page.post_image %}
 				<div class="blog-img position-relative mt-5 mb-5">
-					<img src="{{page.post_image | relative_url}}" alt="{{post.title}}" class="img-fluid w-100"/>
+					<img src="{{page.post_image | relative_url}}" alt="{{page.title | escape}}" class="img-fluid w-100"/>
 				</div>
 				{% endif %}
 				<div class="post-content">
