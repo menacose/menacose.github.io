@@ -481,3 +481,8 @@
 }
 
 .hashtags { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.option-card--featured {
+  border-color: rgba($coral-500, .45);
+  background: linear-gradient(160deg, rgba($coral-500, .08), $white 60%);
+}

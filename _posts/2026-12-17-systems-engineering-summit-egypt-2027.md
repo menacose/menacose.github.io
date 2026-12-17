@@ -29,10 +29,10 @@ featured: true
           <span><i class="ti-world" aria-hidden="true"></i>In person &amp; online</span>
         </div>
         <div class="btn-row mt-4">
-          <a class="btn btn-primary btn-lg" href="https://zfrmz.com/wzpTV2iFCYTq7k7wefsd" target="_blank" rel="noopener">Register to attend</a>
-          <a class="btn btn-ghost-light btn-lg" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">Agenda &amp; speakers</a>
+          <a class="btn btn-primary btn-lg" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">Register &amp; view agenda</a>
+          <a class="btn btn-ghost-light btn-lg" href="#take-part">Ways to take part</a>
         </div>
-        <p class="hero-note">Free registration · Limited in-person seats</p>
+        <p class="hero-note">Free registration for individuals and companies · Limited in-person seats</p>
       </div>
       <div class="col-lg-6">
         <figure class="poster-frame">
@@ -95,12 +95,12 @@ featured: true
   </div>
 </section>
 
-<section class="section section--surface">
+<section class="section section--surface" id="take-part">
   <div class="container">
     <div class="section-head text-center">
       <p class="eyebrow">Take part</p>
       <h2 class="section-title">Choose how you'll join</h2>
-      <p class="section-lead">Registration is free. In-person places are limited and subject to confirmation.</p>
+      <p class="section-lead">Registration is free and required. In-person places are limited and subject to confirmation. The <a href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">official event page</a> has the full agenda, speakers, and sponsorship details.</p>
     </div>
     <div class="row">
       <div class="col-lg-4 mb-4">
@@ -122,12 +122,12 @@ featured: true
         </a>
       </div>
       <div class="col-lg-4 mb-4">
-        <a class="option-card" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">
+        <a class="option-card option-card--featured" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">
           <span class="icon-badge"><i class="ti-agenda" aria-hidden="true"></i></span>
-          <span class="option-card__label">Plan your visit</span>
-          <span class="option-card__title">Agenda &amp; speakers</span>
-          <span class="option-card__text">See the programme for both days.</span>
-          <span class="link-arrow">View agenda</span>
+          <span class="option-card__label">Official event page</span>
+          <span class="option-card__title">Agenda, speakers &amp; sponsorship</span>
+          <span class="option-card__text">Everything about the summit in one place, including registration for individuals and companies.</span>
+          <span class="link-arrow">Visit the event page</span>
         </a>
       </div>
     </div>
@@ -144,7 +144,7 @@ featured: true
           <p class="arabic-panel__theme">من النظم المعقدة إلى النظم الذكية</p>
           <p>يفخر فرع المجلس الدولي لهندسة النظم في الشرق الأوسط وشمال أفريقيا (INCOSE MENA) بالمشاركة في تنظيم أول منتدى دولي يجمع الباحثين والممارسين في مجال هندسة النظم في المنطقة، بالتعاون مع وكالة الفضاء المصرية وبالشراكة الاستراتيجية مع Cyshield.</p>
           <p>انضموا إلى نخبة من الخبراء الدوليين والإقليميين على مدار يومين من الكلمات الرئيسية الدولية، وجلسات الخبراء، والعروض الصناعية، واجتماعات الأعمال.</p>
-          <a class="btn btn-primary mt-2" href="https://zfrmz.com/wzpTV2iFCYTq7k7wefsd" target="_blank" rel="noopener">سجّل للمشاركة</a>
+          <a class="btn btn-primary mt-2" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">سجّل للمشاركة</a>
         </div>
         <div class="col-lg-5">
           <dl class="arabic-facts">
