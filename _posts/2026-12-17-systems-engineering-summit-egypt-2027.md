@@ -32,7 +32,7 @@ featured: true
           <a class="btn btn-primary btn-lg" href="https://claude.ai/artifact/QfzG4xqWN1TjWct31rmNoa" target="_blank" rel="noopener">Register &amp; view agenda</a>
           <a class="btn btn-ghost-light btn-lg" href="#take-part">Ways to take part</a>
         </div>
-        <p class="hero-note">Free registration for individuals and companies · Limited in-person seats</p>
+        <p class="hero-note">Free registration for individuals and companies · Limited in-person seats<br><a href="https://www.linkedin.com/events/systemsengineeringsummit-egypt27539005588253556738/" target="_blank" rel="noopener"><i class="ti-linkedin" aria-hidden="true"></i> Follow the event on LinkedIn</a></p>
       </div>
       <div class="col-lg-6">
         <figure class="poster-frame">
@@ -162,6 +162,7 @@ featured: true
 <section class="section pt-0">
   <div class="container">
     <div class="article__footer mt-0">
+      <a class="btn btn-outline-primary btn-sm" href="https://www.linkedin.com/events/systemsengineeringsummit-egypt27539005588253556738/" target="_blank" rel="noopener"><i class="ti-linkedin" aria-hidden="true"></i> Attend on LinkedIn</a>
       <nav class="hashtags" aria-label="Summit hashtags on LinkedIn">
         <a class="chip" href="https://www.linkedin.com/feed/hashtag/incose/" target="_blank" rel="noopener">#INCOSE</a>
         <a class="chip" href="https://www.linkedin.com/feed/hashtag/incosemena/" target="_blank" rel="noopener">#INCOSEMENA</a>

@@ -486,3 +486,7 @@
   border-color: rgba($coral-500, .45);
   background: linear-gradient(160deg, rgba($coral-500, .08), $white 60%);
 }
+
+.hero-note { line-height: 1.9; }
+.hero-note a { color: rgba($white, .85); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba($white, .35); }
+.hero-note a:hover { color: $white; }
